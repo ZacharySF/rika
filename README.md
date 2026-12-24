@@ -1,28 +1,16 @@
+<!-- The banner and buttons are drawn by art/ in github.com/ZacharySF/ZacharySF. -->
 <p align="center">
-  <img src="docs/assets/rika-hero.svg" width="846" alt="rika! — a home for your beautifully tangled mind. A local-first workspace for connected ideas.">
+  <picture><source media="(max-width: 600px)" srcset="docs/assets/banner-phone.svg"><img src="docs/assets/banner.svg" width="100%" alt="rika!: a home for your beautifully tangled mind. The rika! cat looks out of its box beside the name. On the right is the Brain view, a brain made of thousands of glowing threads in coral, apricot and sky, one point for everything you've written, studied and planned."></picture>
 </p>
 
 <p align="center">
-  Notes become connections. Connections become something you can build.<br>
-  A local-first desktop workspace for your notes, documents, study and plans.
+  Your notes, documents, studying and plans, in one desktop app.<br>
+  They're kept on your own computer, and you don't need an account.<br>
+  This is where you download it.
 </p>
 
 <p align="center">
-  <a href="https://github.com/ZacharySF/rika/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ZacharySF/rika?style=flat-square&label=release&labelColor=000&color=333"></a>
-  <img alt="Linux x86_64" src="https://img.shields.io/badge/linux-x86__64-333?style=flat-square&labelColor=000">
-  <img alt="AppImage and .deb" src="https://img.shields.io/badge/AppImage%20%2B%20.deb-333?style=flat-square&labelColor=000">
-  <img alt="Signed updates" src="https://img.shields.io/badge/updates-signed-333?style=flat-square&labelColor=000">
-</p>
-
-<p align="center">
-  <b><a href="https://github.com/ZacharySF/rika/releases/latest">Download for Linux ↗</a></b>
-  &nbsp; / &nbsp; <a href="#install">Install</a>
-  &nbsp; / &nbsp; <a href="#a-look-around">A look around</a><br>
-  <sub>Local-first · No account needed · One SQLite workspace on your machine</sub>
-</p>
-
-<p align="center">
-  <a href="#at-a-glance">At a glance</a> ·
+  <a href="#download"><b>Download</b></a> ·
   <a href="#install">Install</a> ·
   <a href="#updates-and-your-data">Updates and your data</a> ·
   <a href="#a-look-around">A look around</a> ·
@@ -30,62 +18,46 @@
   <a href="#about-this-repository">About</a>
 </p>
 
-<br>
+## Download
 
-<p align="center"><b>A little less scattered. A lot more connected.</b></p>
-
-<p align="center">
-  <img src="docs/screenshots/home.jpg" width="100%" alt="The rika! home dashboard on black: today's schedule with a line for now, a quick note and a focus timer on the left; up next and an agent session in the middle; and the Rika panel on the right with three drafted replies waiting for Send.">
+<p>
+  <a href="https://github.com/ZacharySF/rika/releases/latest"><picture><source media="(max-width: 600px)" srcset="docs/assets/download-linux-phone.svg"><img src="docs/assets/download-linux.svg" width="512" alt="Download for Linux: AppImage or .deb, for Ubuntu 22.04 and newer"></picture></a>
+  <a href="https://github.com/ZacharySF/rika#which-file"><img src="docs/assets/download-nixos.svg" width="158" alt="NixOS: run the AppImage with appimage-run"></a>
+  <a href="https://github.com/ZacharySF/kitty"><img src="docs/assets/see-source.svg" width="158" alt="Source: MIT licensed, at ZacharySF/kitty"></a>
 </p>
-<p align="center"><sub>Home: today, what's next, and Rika on the right with your replies already drafted.</sub></p>
 
-<br>
+## What rika! is
 
-## At a glance
+The thing you're looking for is always in the other app. The note is in one place, the reading is in another, and the deadline they both belong to is on a calendar that has never heard of either.
+
+rika! keeps them together. A paragraph can belong to a project, a question and next Tuesday's study session all at once, and **home shows you what's next**:
+
+<img src="docs/screenshots/home.jpg" width="100%" alt="The rika! home dashboard on black: today's schedule with a line for now, a quick note and a focus timer on the left; up next and an agent session in the middle; and the Rika panel on the right with three drafted replies waiting for Send.">
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <b>Write</b><br>
-      <sub>Blocks, <code>[[wiki]]</code> links and <code>((block))</code> references. Documents, PDFs, canvases, mind maps and floating quick notes.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <b>Plan</b><br>
-      <sub>A calendar, tasks and goals, with flashcards and study beside the material you're learning.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <b>See</b><br>
-      <sub>The Brain: every record and every edit as a point on a 3D brain or a flat 2D map.</sub>
-    </td>
+    <td width="50%" valign="top"><img src="docs/screenshots/brain.jpg" width="100%" alt="The Brain view: a glowing neural-network brain threaded in red, orange, yellow, green and blue, above a legend counting calendar, applications, jobs, reminders and flashcards."><br><b>See all of it at once.</b> Every record and every edit is a point in the Brain, and a flat map shows how the sections connect.</td>
+    <td width="50%" valign="top"><img src="docs/screenshots/calendar.jpg" width="100%" alt="The calendar's week view: the Calendar title as a menu, one row with the range, Today, and Day, Week, Month, Agenda, Year and Plan; a hairline grid of grey events and today's date in a filled circle; a small month, the week's hours and the selected day's agenda on the right."><br><b>Give it a time.</b> A calendar, tasks and goals, with flashcards beside what you're learning.</td>
   </tr>
   <tr>
-    <td width="33%" valign="top">
-      <b>Delegate</b><br>
-      <sub>Rika reads what changed, drafts the replies and keeps an eye on your coding agents. You press Send.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <b>Shape</b><br>
-      <sub>Rearrange any page, start home from eighteen templates, and pick Black or seventeen other themes.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <b>Grow</b><br>
-      <sub>Switch modules on and off. Heavy parts download as signed packs only when you ask for them.</sub>
-    </td>
+    <td width="50%" valign="top"><img src="docs/screenshots/rika.jpg" width="100%" alt="Rika's page: the conversation with three drafted email replies on the left, and on the right four coding agents with their task, context, tokens, cost and state."><br><b>Hand off the loose ends.</b> Rika drafts replies and watches your coding agents. You press Send.</td>
+    <td width="50%" valign="top"><img src="docs/screenshots/edit.jpg" width="100%" alt="Edit mode on the Find jobs page: a clock and a quick note dragged onto the page, a dashed outline with a grip around the quick note, and a small bar at the bottom with Widgets, Parent, Remove widget, Reset page and Done."><br><b>Move anything.</b> Drag a block, stretch it, drop in a clock or a quick note, on any page.</td>
   </tr>
 </table>
 
-<br>
+<p align="center"><sub>These show a demo workspace with made-up data.</sub></p>
 
 ## Install
 
-1. **[Download the latest release.](https://github.com/ZacharySF/rika/releases/latest)**
-2. Install the `.deb` with your software installer, or run the AppImage.
-3. Open rika! from your application launcher and choose **Start locally**.
+<img align="right" src="docs/screenshots/welcome.jpg" width="330" alt="The rika! welcome card: the words Welcome to rika!, a greyed-out Continue with Google button and a white Start locally button.">
 
-<p align="center">
-  <img src="docs/screenshots/welcome.jpg" width="62%" alt="The rika! welcome card: a glowing neural-network brain above the words 'Welcome to rika!', with Continue with Google and Start locally buttons">
-</p>
-<p align="center"><sub>First launch: one button to start locally. No account needed.</sub></p>
+1. Press **Download for Linux** above and pick a file from the latest release.
+2. Install the `.deb` with your software installer, or run the AppImage.
+3. Open rika! from your launcher and choose **Start locally**. That's it.
+
+Nothing needs Google sign-in. It stays greyed out unless you set up a Google client of your own.
+
+<br clear="both">
 
 ### Which file?
 
@@ -95,98 +67,86 @@
 | Other Linux desktops (x86_64, glibc 2.35+) | `kitty_<version>_amd64.AppImage` | Keep it in a writable folder such as `~/Applications`, allow it to run as a program, and double-click it. Needs FUSE (`libfuse2` on Ubuntu 22.04). |
 | NixOS | the AppImage | Run it through `appimage-run`, which keeps signed self-updates working. |
 
-The files still carry the project's earlier name, `kitty`; the app installs as
-**rika! Workspace** (package `rika-workspace`) and has nothing to do with the
-`kitty` terminal. These installers don't cover ARM, Windows or macOS.
+The files still carry the project's old name, `kitty`. The app installs as **rika! Workspace** (package `rika-workspace`) and has nothing to do with the `kitty` terminal. There's no ARM, Windows or macOS build yet.
 
 <br>
 
 ## Updates and your data
 
-- **Updates are signed.** Use **Check for updates** in the app or the tray menu,
-  then **Download update** and **Install and restart**. The app checks every
-  installer against the key built into it before it touches anything.
-- **Your workspace lives apart from the app.** Notes, databases and settings stay
-  in `~/.local/share/kitty/workspace` by default and are reused in place. Updating, replacing
-  or uninstalling the app leaves them alone. **Settings → Backup** saves the whole
-  workspace to one file and restores it into a new, empty folder (from v0.3.42). Device
-  sync between two computers carries notes only (not attachments, calendar, study, jobs
-  or settings), and both must be on.
-- **Modules download only when you ask.** The Brain, Themes, Voice, Math and
-  others come as packs from the same release, checked against a signed list and
-  their SHA-256 before they're used.
-- **No account needed.** Choose **Start locally** and your workspace is one
-  SQLite database on your machine; Google sign-in is optional.
-- **Cloud AI is optional.** Rika thinks through [OpenRouter](https://openrouter.ai)
-  on your own key, so what you ask her goes there. Without a key she still runs
-  simple commands.
+**Updates are signed.** Use **Check for updates** in the app or the tray menu, then **Download update** and **Install and restart**. The app checks every installer against the key built into it before it touches anything.
+
+**Your workspace isn't part of the app.** Notes, databases and settings stay in `~/.local/share/kitty/workspace`. Updating, replacing or uninstalling rika! leaves them alone.
+
+**You can take it with you.** **Settings › Backup** saves the whole workspace to one file and restores it into a new, empty folder (from v0.3.42). Device sync between two computers carries notes only, not attachments, calendar, study, jobs or settings, and both have to be on.
+
+**Extra parts come when you ask.** The Brain, Themes, Voice, Math and the rest download as packs from the same release, checked against a signed list and their SHA-256 before they're used.
+
+**Cloud AI is optional.** Rika thinks through [OpenRouter](https://openrouter.ai) on your own key, so what you ask her, and what she reads to answer, goes there. Without a key she still runs simple commands.
 
 <br>
 
 ## A look around
 
-### Follow the thread
+This is the short version. [The full tour](https://github.com/ZacharySF/kitty#a-look-around) is with the source.
 
-Every record and every edit becomes a glowing point in the **Brain**: a
-neural-network map of everything you've written, studied and planned. Prefer
-flat ground? Switch to the **2D** map.
+<details>
+<summary><b>Writing.</b> Blocks, links between them, documents, PDFs and canvases.</summary>
 
-<img src="docs/screenshots/brain.jpg" width="100%" alt="The Brain view: a glowing neural-network brain threaded in red, orange, yellow, green and blue, above a legend counting calendar, applications, jobs, reminders and flashcards.">
+Write in blocks. Link a page with `[[wiki]]` links, or point at one exact passage with `((block))` references.
+Documents, PDFs, canvases, mind maps and floating quick notes live in the same workspace.
 
-### Give it somewhere to go
+</details>
 
-Put the next step on your calendar: one quiet row of controls, a line for now,
-and the day you picked beside it.
+<details>
+<summary><b>Rika.</b> She reads what changed overnight and drafts the replies.</summary>
 
-<img src="docs/screenshots/calendar.jpg" width="100%" alt="The calendar's week view: the Calendar title as a menu, one row with the range, Today, and Day, Week, Month, Agenda, Year and Plan; a hairline grid of grey events, today's date in a filled circle and a line marking the time now; a small month, the week's hours and the selected day's agenda on the right.">
+She tells you what happened in a few lines and drafts the replies; **you** press Send. Her own page shows the coding
+agents working for you, and **Ctrl + R** docks her beside any page.
 
-### Someone to hand the loose ends to
+</details>
 
-Rika reads what changed overnight and tells you in a few lines. She drafts the
-replies; **you** press Send. Her own page shows the coding agents working for you,
-and **Ctrl + R** docks her beside any page.
+<details>
+<summary><b>Looking for work.</b> It finds jobs and fills in the forms. It never presses Submit.</summary>
 
-<img src="docs/screenshots/rika.jpg" width="100%" alt="Rika's page: the conversation with three drafted email replies on the left, and on the right four coding agents with their task, context, tokens, cost and state.">
-
-### Looking for work? Three tabs, one bar.
-
-Turn on ApplyAI and **Career** keeps the search in one place: **Find**, **Saved**
-and **Track**. Tick the jobs and press Fill: rika! fills in the forms and stops
-before Submit, every time.
+Turn on ApplyAI and **Career** keeps the search in one place: **Find**, **Saved** and **Track**. Tick the jobs and press
+Fill: rika! fills in the forms and stops before Submit, every time.
 
 <img src="docs/screenshots/jobs.jpg" width="100%" alt="Career's Find jobs page: Find, Saved and Track across the top with More on the right, Ready to apply beside Progress and Add a job link, a list of ranked jobs with two ticked, and a small bar at the bottom offering Save, Change, Check and Fill in 2 forms.">
 
-### Your desk, not ours
+</details>
 
-Press **Ctrl + Shift + Space** on any page. Drag a block where you want it, pull
-an edge to resize it, and open **Widgets** to drag in a clock, a quick note or
-your goals.
+<details>
+<summary><b>Your own layout.</b> Eighteen home templates, and every page can be rearranged.</summary>
 
-<img src="docs/screenshots/edit.jpg" width="100%" alt="Edit mode on the Find jobs page: a clock and a quick note dragged onto the page, a dashed outline with a grip around the quick note, and a small bar at the bottom with Widgets, Parent, Remove widget, Reset page and Done.">
+Press **Ctrl + Shift + Space** on any page. Drag a block where you want it, pull an edge to resize it, and open
+**Widgets** to drag in a clock, a quick note or your goals.
 
-### Black by default. Loud when you want it.
+</details>
 
-rika! opens in **Black**: white type, hairlines, nothing glowing. Turn Themes on
-for seventeen more, and press **Ctrl + Y** to slide through them live. Turn
-Animations on if you want pages to turn instead of blink.
+<details>
+<summary><b>Themes.</b> Black by default. Seventeen more when you want them.</summary>
 
-<p align="center">
-  <img src="docs/screenshots/kitty.jpg" width="49%" alt="The Kitty theme: the same home in heavy capitals and tube yellow over a green, grainy film still of a corridor, with the page's name running down the edge.">
-  <img src="docs/screenshots/themes.jpg" width="49%" alt="The theme carousel: five theme cards in a row over a blurred, blossom-pink preview of the page, with Blossom raised in the middle and the hint 'Ctrl + Y next · Enter keep · Esc undo' beneath.">
-</p>
-<p align="center"><sub>Left: the Kitty theme. Right: Ctrl + Y, previewing Blossom.</sub></p>
+rika! opens in **Black**: white type, hairlines, nothing glowing. Turn Themes on for seventeen more, and press
+**Ctrl + Y** to slide through them live. Turn Animations on if you want pages to turn instead of blink.
 
-### Only the parts you want
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/screenshots/kitty.jpg" width="100%" alt="The Kitty theme: the same home in heavy capitals and tube yellow over a green, grainy film still of a corridor, with the page's name running down the edge."><br><b>Kitty.</b> The same home on a different night.</td>
+    <td width="50%" valign="top"><img src="docs/screenshots/themes.jpg" width="100%" alt="The theme carousel: five theme cards in a row over a blurred, blossom-pink preview of the page, with Blossom raised in the middle and the hint 'Ctrl + Y next · Enter keep · Esc undo' beneath."><br><b>Ctrl + Y.</b> Sliding through them, with Blossom up next.</td>
+  </tr>
+</table>
 
-Keep the workspace, add a terminal when you're building, turn on ApplyAI when
-you're looking for work, or download the Brain, Themes and Animations. Disabled
-modules disappear; their data stays.
+</details>
 
-<p align="center">
-  <img src="docs/screenshots/modules.jpg" width="72%" alt="Settings › Modules: switches for ApplyAI, Workspace, Math, LearnHarness, Terminal, Voice, Brain, Themes, Animations and Icons, each with one line saying what it does.">
-</p>
+<details>
+<summary><b>Only the parts you want.</b> Switch the rest off. Their data stays.</summary>
 
-<p align="center"><sub>Screenshots use a demo workspace with synthetic data.</sub></p>
+Keep the workspace, add a terminal when you're building, turn on ApplyAI when you're looking for work, or download the
+Brain, Themes and Animations. Disabled modules disappear from the menus.
+
+<img src="docs/screenshots/modules.jpg" width="72%" alt="Settings › Modules: switches for ApplyAI, Workspace, Math, LearnHarness, Terminal, Voice, Brain, Themes, Animations and Icons, each with one line saying what it does.">
+
+</details>
 
 <br>
 
@@ -208,11 +168,6 @@ modules disappear; their data stays.
 
 ## About this repository
 
-This repository holds the official installers, module packs and signed update
-metadata. The application source is public at
-[ZacharySF/kitty](https://github.com/ZacharySF/kitty) (MIT).
-The LearnHarness pack includes its corresponding source and licences.
+It holds the official installers, module packs and signed update metadata. The code is public at [ZacharySF/kitty](https://github.com/ZacharySF/kitty), under MIT. The LearnHarness pack includes its corresponding source and licences.
 
-**Never share your workspace, credentials, resumes or private database in an issue.**
-
-<sub>The wordmark uses <a href="https://fraunces.undercase.xyz">Fraunces</a> by Undercase Type, embedded under the <a href="docs/assets/OFL-Fraunces.txt">SIL Open Font License</a>.</sub>
+**Please never put your workspace, credentials, resumes or private database in an issue.**
